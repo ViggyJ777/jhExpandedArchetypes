@@ -82,7 +82,7 @@
             "Text": "Conflagration"
         },
 		"fd93ef92-60d3-4e84-a5ee-4a182e40d4ae": {
-            "Text": "Enemies hit by the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g}'s Flame and Melta attacks suffer additional levels of {g|Encyclopedia:BurningEffect}burning{/g} equal to the Warrior's {g|Encyclopedia:WarhammerBallisticSkill}Ballistic Skill{/g} {g|Encyclopedia:Bonus}bonus{/g}."
+            "Text": "Enemies hit by the {g|Encyclopedia:CareerFighterGlossary}Warrior{/g}'s Flame and Melta attacks suffer {unit_stat|WarhammerBallisticSkill|bonus} additional levels of {g|Encyclopedia:BurningEffect}burning{/g}."
         },
 		"43b89354-1d6a-42b6-8855-3662cf9023a9": {
             "Text": "Pyromaniac"
